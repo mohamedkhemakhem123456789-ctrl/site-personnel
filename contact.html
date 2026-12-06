@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact -Mohamed Khemakhem</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mohamed Khemakhem</h1>
+    <p>Me contacter</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="manifestations.html">Manifestations</a></li>
+        <li><a href="matieres.html">Matières &amp; projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a class="actif" href="contact.html">Contact</a></li>
+        <li><a href="temoignage.html">Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Envoyez-moi un message</h2>
+      <form action="mailto:mohamedkhemakhem123456789@gmail.com" method="post" >
+        <label for="nom">Nom complet</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">Votre email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="sujet">Sujet</label>
+        <input type="text" id="sujet" name="sujet" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <input type="submit" value="Envoyer">
+        <input type="reset" value="Effacer">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mohamed Khemakhem - Mini-projet Programmation Web I - IIT</p>
+  </footer>
+</body>
+</html>

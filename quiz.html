@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz HTML / CSS / JavaScript - Mohamed Khemakhem</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Mohamed Khemakhem</h1>
+    <p>Quiz : le développement web</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="manifestations.html">Manifestations</a></li>
+        <li><a href="matieres.html">Matières &amp; projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a class="actif" href="quiz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="temoignage.html">Témoignage IIT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Testez vos connaissances en HTML, CSS et JavaScript</h2>
+      <p>Répondez aux 12 questions puis cliquez sur « Valider » pour obtenir votre note.</p>
+
+      <form id="formQuiz">
+
+  <fieldset class="question">
+    <legend><strong>1. Que signifie HTML ?</strong></legend>
+    <label><input type="radio" name="q0"> HyperText Markup Language</label>
+    <label><input type="radio" name="q0"> High Tech Modern Language</label>
+    <label><input type="radio" name="q0"> HyperText Machine Language</label>
+    <label><input type="radio" name="q0"> Home Tool Markup Language</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>2. Quelle balise sémantique représente le menu de navigation ?</strong></legend>
+    <label><input type="radio" name="q1"> &lt;menu&gt;</label>
+    <label><input type="radio" name="q1"> &lt;nav&gt;</label>
+    <label><input type="radio" name="q1"> &lt;navigation&gt;</label>
+    <label><input type="radio" name="q1"> &lt;links&gt;</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>3. Quelle balise permet d'insérer une image ?</strong></legend>
+    <label><input type="radio" name="q2"> &lt;image&gt;</label>
+    <label><input type="radio" name="q2"> &lt;picture src&gt;</label>
+    <label><input type="radio" name="q2"> &lt;img&gt;</label>
+    <label><input type="radio" name="q2"> &lt;src&gt;</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>4. Quel attribut fournit un texte alternatif pour une image ?</strong></legend>
+    <label><input type="radio" name="q3"> title</label>
+    <label><input type="radio" name="q3"> alt</label>
+    <label><input type="radio" name="q3"> text</label>
+    <label><input type="radio" name="q3"> name</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>5. Quelle balise sert à relier un fichier CSS externe ?</strong></legend>
+    <label><input type="radio" name="q4"> &lt;style src&gt;</label>
+    <label><input type="radio" name="q4"> &lt;css&gt;</label>
+    <label><input type="radio" name="q4"> &lt;link&gt;</label>
+    <label><input type="radio" name="q4"> &lt;script&gt;</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>6. Quelle propriété CSS change la couleur du texte ?</strong></legend>
+    <label><input type="radio" name="q5"> font-color</label>
+    <label><input type="radio" name="q5"> text-color</label>
+    <label><input type="radio" name="q5"> color</label>
+    <label><input type="radio" name="q5"> foreground</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>7. Comment sélectionne-t-on un élément ayant l'id « titre » en CSS ?</strong></legend>
+    <label><input type="radio" name="q6"> .titre</label>
+    <label><input type="radio" name="q6"> #titre</label>
+    <label><input type="radio" name="q6"> titre</label>
+    <label><input type="radio" name="q6"> *titre</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>8. Quelle propriété CSS ajoute de l'espace à l'intérieur d'un élément, entre le contenu et la bordure ?</strong></legend>
+    <label><input type="radio" name="q7"> margin</label>
+    <label><input type="radio" name="q7"> spacing</label>
+    <label><input type="radio" name="q7"> padding</label>
+    <label><input type="radio" name="q7"> border-space</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>9. Quel mot-clé déclare une variable modifiable en JavaScript moderne ?</strong></legend>
+    <label><input type="radio" name="q8"> let</label>
+    <label><input type="radio" name="q8"> const</label>
+    <label><input type="radio" name="q8"> int</label>
+    <label><input type="radio" name="q8"> string</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>10. Quelle méthode retourne un élément à partir de son id ?</strong></legend>
+    <label><input type="radio" name="q9"> document.getElementById()</label>
+    <label><input type="radio" name="q9"> document.getId()</label>
+    <label><input type="radio" name="q9"> document.queryId()</label>
+    <label><input type="radio" name="q9"> document.findElement()</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>11. Quel événement se déclenche lors du clic sur un élément ?</strong></legend>
+    <label><input type="radio" name="q10"> onpress</label>
+    <label><input type="radio" name="q10"> onclick</label>
+    <label><input type="radio" name="q10"> onhit</label>
+    <label><input type="radio" name="q10"> onmouseclick</label>
+  </fieldset>
+
+  <fieldset class="question">
+    <legend><strong>12. Quelle balise sémantique représente le pied de page ?</strong></legend>
+    <label><input type="radio" name="q11"> &lt;bottom&gt;</label>
+    <label><input type="radio" name="q11"> &lt;end&gt;</label>
+    <label><input type="radio" name="q11"> &lt;footer&gt;</label>
+    <label><input type="radio" name="q11"> &lt;foot&gt;</label>
+  </fieldset>
+
+  <button type="button" onclick="valider()">Valider</button>
+  <button type="reset" onclick="recommencer()">Recommencer</button>
+</form>
+
+<div id="resultat"></div>
+
+      <div id="resultat" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mohamed Khemakhem - Mini-projet Programmation Web I - IIT</p>
+  </footer>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>

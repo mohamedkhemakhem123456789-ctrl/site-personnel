@@ -1,0 +1,328 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  font-family: trebuchet, helvetica, sans-serif;
+  background-color: whitesmoke;
+  color: black;
+  line-height: 150%;
+}
+
+a {
+  color: royalblue;
+}
+
+a:hover {
+  color: orange;
+}
+
+header {
+  background-color: midnightblue;
+  background-image: linear-gradient(to right, midnightblue, royalblue);
+  color: white;
+  text-align: center;
+  padding: 25px 15px 10px 15px;
+}
+
+header h1 {
+  font-size: 2em;
+  text-shadow: 2px 2px 4px black;
+}
+
+header p {
+  color: lavender;
+  margin-bottom: 15px;
+}
+
+nav {
+  text-align: center;
+}
+
+nav ul {
+  list-style-type: none;
+  line-height: 220%;
+  padding-bottom: 10px;
+}
+
+nav li {
+  display: inline;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0px 12px;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
+
+nav a:hover {
+  background-color: orange;
+  color: black;
+}
+
+.actif {
+  background-color: orange;
+  color: black;
+}
+
+main {
+  width: 90%;
+  max-width: 950px;
+  margin: 25px auto;
+}
+
+section, article {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 3px 3px 6px gray;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: midnightblue;
+  border-bottom: 3px solid orange;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color: royalblue;
+  margin: 10px 0px 5px 0px;
+}
+
+h3 + p {
+  color: dimgray;
+  font-style: italic;
+}
+
+p {
+  margin-bottom: 10px;
+  text-align: justify;
+}
+
+blockquote {
+  border-left: 5px solid orange;
+  background-color: aliceblue;
+  padding: 15px;
+  margin: 10px 0px;
+  font-style: italic;
+}
+
+ul.liste {
+  margin-left: 25px;
+  list-style-type: square;
+}
+
+ul.liste li {
+  margin-bottom: 5px;
+}
+
+.profil {
+  display: flex;
+  gap: 25px;
+}
+
+.profil div {
+  flex: 1;
+}
+
+.photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 100px;
+  border: 4px solid orange;
+}
+
+.reseaux {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.reseaux a {
+  background-color: midnightblue;
+  color: white;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+.reseaux a:hover {
+  background-color: royalblue;
+  color: white;
+}
+
+.galerie {
+  display: flex;
+  gap: 20px;
+}
+
+figure {
+  flex: 1;
+  background-color: whitesmoke;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+figure img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+figcaption {
+  font-size: 0.9em;
+  color: dimgray;
+  margin-top: 5px;
+}
+
+table {
+  width: 100%;
+}
+
+th {
+  background-color: midnightblue;
+  color: white;
+  padding: 8px;
+  text-align: left;
+}
+
+td {
+  background-color: aliceblue;
+  padding: 8px;
+}
+
+.barre {
+  background-color: gainsboro;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 14px;
+  margin-bottom: 12px;
+}
+
+.barre span {
+  display: block;
+  height: 100%;
+  background-image: linear-gradient(to right, royalblue, orange);
+}
+
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 95%;
+  padding: 8px;
+  border: 1px solid darkgray;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+input:focus,
+textarea:focus {
+  background-color: aliceblue;
+  border-color: royalblue;
+}
+
+button,
+input[type="submit"],
+input[type="reset"] {
+  margin-top: 15px;
+  margin-right: 8px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 4px;
+  background-color: midnightblue;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: royalblue;
+}
+
+.question {
+  border: 1px dashed darkgray;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.question legend {
+  font-weight: bold;
+  color: midnightblue;
+}
+
+.question label {
+  font-weight: normal;
+  margin-top: 4px;
+  cursor: pointer;
+}
+
+#resultat {
+  display: none;
+  background-color: aliceblue;
+  border-left: 6px solid orange;
+  padding: 15px 20px;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+#resultat ol {
+  margin-left: 25px;
+}
+
+.note {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: midnightblue;
+}
+
+.juste {
+  color: forestgreen;
+}
+
+.faux {
+  color: firebrick;
+}
+
+footer {
+  background-color: midnightblue;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.9em;
+}
+
+@media only screen and (max-width: 600px) {
+  header h1 {
+    font-size: 1.5em;
+  }
+
+  main {
+    width: 95%;
+  }
+
+  .profil {
+    flex-direction: column;
+  }
+
+  .galerie {
+    flex-direction: column;
+  }
+
+  .reseaux {
+    flex-direction: column;
+  }
+}
