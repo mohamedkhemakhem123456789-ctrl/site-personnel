@@ -326,3 +326,7 @@ footer {
     flex-direction: column;
   }
 }
+
+.github-hidden {
+    display: none;
+}

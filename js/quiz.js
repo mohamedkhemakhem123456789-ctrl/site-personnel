@@ -58,3 +58,8 @@ function recommencer() {
   zone.innerHTML = "";
   zone.style.display = "none";
 }
+if (window.location.hostname.includes("github.io")) {
+    document.querySelectorAll(".github-hidden").forEach(image => {
+        image.style.display = "none";
+    });
+}
